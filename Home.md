@@ -22,7 +22,7 @@ If the above commands complete successfully we are ready to reboot the router. A
 
 In the same terminal window you should see the router booting up and stopping at the Marvell>> prompt
 
-Download the firmware image for WRT1900AC (either the stock image or McWRT) and save it to the tftpboot directory.
+Download the firmware image for WRT1900AC (either the stock image or OpenWRT) and save it to the tftpboot directory.
 
 At the Marvell>> prompt issue the following commands tftp 192.168.1.2 then get <firmware image name>
 
