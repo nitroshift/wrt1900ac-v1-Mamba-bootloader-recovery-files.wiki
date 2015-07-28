@@ -6,7 +6,7 @@ A USB-TTL adapter (get one from Amazon, Ebay, etc…). I used an old Nokia DKU-5
 
 Download kwboot.tar and save it to your home directory (to keep command lines short). First of all get root acces in the Terminal. Type sudo -i and press Enter, then install kwboot by going to the location you saved it to (Home directory in my case) cd /home/test/ Unzip the archive tar –xvf kwboot.tar Actual compilation of kwboot: gcc kwboot.c
 
-Download the 2 files needed for unbricking the router. As you noticed, one file is for booting from UART, the other will be transferred to the router and written to its NAND. Save them in the kwboot directory (/home/test/kwboot/ in my case)
+Download the 2 files needed for unbricking the router (u-boot-uart.kwb and u-boot-nand.kwb). As you noticed, one file is for booting from UART, the other will be transferred to the router and written to its NAND. Save them in the kwboot directory (/home/test/kwboot/ in my case)
 
 Now let’s set the executable bit on kwboot file chmod 777 kwboot
 
